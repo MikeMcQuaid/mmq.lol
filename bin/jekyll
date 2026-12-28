@@ -1,4 +1,5 @@
 #!/bin/bash
+# Synced from MikeMcQuaid/.github. Edit the shared script there.
 
 set -euo pipefail
 
